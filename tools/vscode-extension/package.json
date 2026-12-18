@@ -115,7 +115,7 @@
     "mustache": "^4.2.0",
     "open-file-explorer": "^1.0.2",
     "simple-git": "^3.16.1",
-    "unzipper": "^0.10.11",
+    "unzipper": "^0.12.5",
     "which": "^5.0.0"
   }
 }
